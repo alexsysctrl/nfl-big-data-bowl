@@ -1,0 +1,61 @@
+feature,importance
+num__combine_height,0.03542038203976663
+num__combine_weight,0.02128909648333354
+num__hand_size,0.025104867315481425
+num__arm_length,0.019150371173026915
+num__wing_span,0.021788706425800185
+num__ten_yd_split,0.009049465518802445
+num__forty,0.02239620315341171
+num__vertical,0.014142721632483738
+num__broad_jump,0.02186927658235029
+num__three_cone,0.0044892474341191105
+num__short_shuttle,0.0043459957597306
+num__bench_reps,0.009540161183228407
+num__ngs_athleticism_score,0.033986054348539914
+num__ngs_college_production_score,0.02266829552740338
+num__ngs_final_score,0.018611138228306935
+num__draft_round,0.005853045654530243
+num__draft_overall_pick,0.6850758888749747
+cat__combine_position_DB,0.0014856410269774192
+cat__combine_position_DL,0.0059432540652239775
+cat__combine_position_OL,0.0036838578834957362
+cat__combine_position_TE,0.00020300583199330078
+cat__combine_position_WR,0.002765965810498843
+cat__nfl_position_C,0.0
+cat__nfl_position_CB,0.0007031199250228258
+cat__nfl_position_DB,0.0
+cat__nfl_position_DE,0.0
+cat__nfl_position_DT,0.0002320651011846059
+cat__nfl_position_FB,0.0
+cat__nfl_position_FS,0.0
+cat__nfl_position_G,0.00027621717455708834
+cat__nfl_position_ILB,0.0
+cat__nfl_position_MLB,0.0
+cat__nfl_position_NT,0.0
+cat__nfl_position_OLB,6.775441739655981e-05
+cat__nfl_position_RB,0.0
+cat__nfl_position_SS,0.0
+cat__nfl_position_T,8.628268693632056e-05
+cat__nfl_position_TE,0.0
+cat__nfl_position_WR,0.0005337526717373067
+cat__college_conference_American Athletic Conference,0.0
+cat__college_conference_Atlantic Coast Conference,0.0002678612739002273
+cat__college_conference_Big South - Ohio Valley Conference,0.0
+cat__college_conference_Big Ten Conference,0.006665610094978649
+cat__college_conference_Big Twelve Conference,0.0009763686401478412
+cat__college_conference_Conference USA,0.0
+cat__college_conference_Great Lakes Intercollegiate Athletic Conference,0.0
+cat__college_conference_Independent,0.0
+cat__college_conference_Ivy League,0.0
+cat__college_conference_Mid-American Conference,0.0
+cat__college_conference_Mid-Eastern Athletic Conference,0.0
+cat__college_conference_Missouri Valley Football Conference,0.0
+cat__college_conference_Mountain West Conference,0.0
+cat__college_conference_Pacific Twelve Conference,0.00015016316978889869
+cat__college_conference_Patriot League,0.0
+cat__college_conference_Southeastern Conference,0.0011781628908702783
+cat__college_conference_Southern Conference,0.0
+cat__college_conference_Southland Conference,0.0
+cat__college_conference_Southwestern Athletic Conference,0.0
+cat__college_conference_Sun Belt Conference,0.0
+cat__college_conference_United Athletic Conference,0.0
