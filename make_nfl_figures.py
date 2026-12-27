@@ -1,9 +1,10 @@
+import os
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import pandas as pd
 
-root = Path('/Users/alex/Desktop/nfl_data')
+root = Path(os.environ.get('NFL_DATA_DIR', 'data'))
 importance = pd.read_csv(root / 'feature_importance.csv').sort_values('importance', ascending=True).tail(15)
 metrics = pd.DataFrame({
     'weight': [0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.75, 1.0],

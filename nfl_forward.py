@@ -1,3 +1,4 @@
+import os
 import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer
@@ -7,7 +8,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.linear_model import Ridge, LinearRegression
 from sklearn.metrics import mean_absolute_error
 
-root = '/Users/alex/.cache/kagglehub/competitions/nfl-big-data-bowl-2027/nfl-big-data-bowl-2027/'
+root = os.environ.get('NFL_DATA_DIR', 'data') + '/'
 c = pd.read_csv(root + 'combine_results.csv')
 p = pd.read_csv(root + 'players.csv')
 s = pd.read_csv(root + 'player_career_successes.csv')

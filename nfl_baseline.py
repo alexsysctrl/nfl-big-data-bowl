@@ -1,3 +1,4 @@
+import os
 import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer
@@ -9,7 +10,7 @@ from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error
 import xgboost as xgb
 
-root = '/Users/alex/.cache/kagglehub/competitions/nfl-big-data-bowl-2027/nfl-big-data-bowl-2027/'
+root = os.environ.get('NFL_DATA_DIR', 'data') + '/'
 c = pd.read_csv(root + 'combine_results.csv')
 p = pd.read_csv(root + 'players.csv')
 s = pd.read_csv(root + 'player_career_successes.csv')
@@ -78,7 +79,9 @@ model.fit(X, y)
 importances = model.named_steps['model'].feature_importances_
 names = model.named_steps['pre'].get_feature_names_out()
 order = np.argsort(importances)[::-1][:15]
-pd.DataFrame({'feature': names, 'importance': importances}).to_csv('/Users/alex/Desktop/nfl_data/feature_importance.csv', index=False)
+os.makedirs(os.environ.get('NFL_OUTPUT_DIR', 'output'), exist_ok=True)
+pd.DataFrame({'feature': names, 'importance': importances}).to_csv(os.environ.get('NFL_OUTPUT_DIR', 'output') + '/feature_importance.csv', index=False)
 print('top features', [(names[i], float(importances[i])) for i in order], flush=True)
 df['pred_snaps'] = np.expm1(model.predict(X))
-df.to_csv('/Users/alex/Desktop/nfl_data/nfl_predictions.csv', index=False)
+os.makedirs(os.environ.get('NFL_OUTPUT_DIR', 'output'), exist_ok=True)
+df.to_csv(os.environ.get('NFL_OUTPUT_DIR', 'output') + '/nfl_predictions.csv', index=False)
