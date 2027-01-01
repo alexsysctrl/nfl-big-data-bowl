@@ -1,0 +1,14 @@
+{
+  "calibration_mae": 370.0951024025713,
+  "weights": {
+    "base": 0.25,
+    "tracking_all": 0.4,
+    "mean": 0.35
+  },
+  "test_rows": 173,
+  "test_mae": 207.74358639416357,
+  "mean_test_mae": 271.69269928382755,
+  "base_test_mae": 299.1247329710983,
+  "tracking_test_mae": 310.09184237745666,
+  "core_control_mae": 192.72397124312988
+}

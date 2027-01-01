@@ -1,0 +1,5 @@
+{
+  "train_log_mean": 5.630983565043871,
+  "calibration_log_mean": 5.630983565043871,
+  "test_log_mean": 5.365213930794299
+}

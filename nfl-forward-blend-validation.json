@@ -1,0 +1,28 @@
+{
+  "mean_calibration_prediction": 277.9363347840905,
+  "mean_test_prediction": 212.8369761021644,
+  "arms": {
+    "base": {
+      "calibration_rows": 177,
+      "test_rows": 173,
+      "selected_weight": 0.62,
+      "calibration_mae": 381.771546795823,
+      "test_prediction_rows": 173,
+      "test_ids_unique": true,
+      "unblended_test_mae": 299.1247329710983,
+      "mean_test_mae": 271.69269928382755,
+      "blended_test_mae": 196.5119649679982
+    },
+    "tracking": {
+      "calibration_rows": 177,
+      "test_rows": 173,
+      "selected_weight": 0.65,
+      "calibration_mae": 374.32489071925073,
+      "test_prediction_rows": 173,
+      "test_ids_unique": true,
+      "unblended_test_mae": 310.09184237745666,
+      "mean_test_mae": 271.69269928382755,
+      "blended_test_mae": 214.79575947630497
+    }
+  }
+}
